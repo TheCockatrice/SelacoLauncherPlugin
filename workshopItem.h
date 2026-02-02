@@ -7,8 +7,8 @@
 #include <string>
 #include <filesystem>
 
-#include "./steam/steam_api.h"
-#include "./steam/steam_api_common.h"
+#include "./steam/public/steam/steam_api.h"
+#include "./steam/public/steam/steam_api_common.h"
 #include "stringfuncs.h"
 
 

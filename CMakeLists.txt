@@ -8,7 +8,7 @@ enable_testing()
 
 add_library(libSteam SHARED IMPORTED)
 set_target_properties(libSteam 
-    PROPERTIES IMPORTED_LOCATION ${CMAKE_SOURCE_DIR}/steam/lib/linux64/libsteam_api.so)
+    PROPERTIES IMPORTED_LOCATION ${CMAKE_SOURCE_DIR}/steam/redistributable_bin/linux64/libsteam_api.so)
 
 set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wno-invalid-offsetof")
 

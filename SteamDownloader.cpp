@@ -13,8 +13,8 @@
 #include <unordered_map>
 #include <regex>
 
-#include "./steam/steam_api.h"
-#include "./steam/steam_api_common.h"
+#include "./steam/public/steam/steam_api.h"
+#include "./steam/public/steam/steam_api_common.h"
 
 #include "stringfuncs.h"
 #include "workshopItem.h"
